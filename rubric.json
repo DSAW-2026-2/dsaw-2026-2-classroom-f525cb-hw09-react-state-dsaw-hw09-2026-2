@@ -1,0 +1,34 @@
+{
+  "name": "HW09 — React State",
+  "homeworkNumber": 9,
+  "structure": {
+    "maxPoints": 20,
+    "requiredFiles": [
+      { "path": "package.json", "description": "Node project with React", "points": 5 },
+      { "path": "src/App.jsx", "description": "Root React component", "points": 5 }
+    ],
+    "requiredFolders": [
+      { "path": "src", "description": "Source directory", "points": 5 },
+      { "path": "src/components", "description": "Components directory", "points": 5 }
+    ]
+  },
+  "quality": {
+    "maxPoints": 20,
+    "checks": ["eslint"]
+  },
+  "deployment": {
+    "maxPoints": 20,
+    "type": "github-pages"
+  },
+  "acceptance": {
+    "maxPoints": 40,
+    "sourcePaths": ["src/App.jsx"],
+    "criteria": [
+      "useState is used for at least two distinct pieces of state — not just one flag",
+      "useEffect is used for data fetching — the fetch is triggered on component mount and uses the dependency array correctly",
+      "A controlled form is implemented: input values are stored in state and the form is cleared/reset after submission",
+      "The form shows inline validation error messages before the user submits — errors appear next to the relevant field, not as an alert()",
+      "The component implements the main feature of the team's semester project (not a generic todo list or counter)"
+    ]
+  }
+}
